@@ -53,7 +53,9 @@ Dataset yang digunakan berasal dari **UCI Machine Learning Repository** (Heart D
 **Random Forest**
 ![Feature Importance Random Forest](images/feature_importance_rf.png)
 
----
+# Kesimpulan
+Berdasarkan hasil feature importances ini menunjukkan bahwa fitur yang paling berpengaruh dalam prediksi penyakit jantung adalah cp (chest pain type).
+Hal ini masuk akal secara medis, karena tipe nyeri dada memang menjadi indikator utama dalam diagnosis penyakit jantung.
 
 ## 🚀 Cara Menjalankan
 
