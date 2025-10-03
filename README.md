@@ -37,13 +37,8 @@ Dataset yang digunakan berasal dari **UCI Machine Learning Repository** (Heart D
 | Gradient Boosting  | 0.99     | 1.0       | 0.98   | 0.99     | 0.99 |
 | Random Forest      | 0.98     | 0.98      | 0.98   | 0.98     | 1.0    |
 
-0.980519   0.981013  0.981013  0.981013
-1  Gradient Boosting  0.990260   1.000000  0.981013  0.990415
-2      Random Forest  0.980519   0.981013  0.981013  0.981013
 
----
-
-## 📊 Visualisasi
+## Visualisasi
 
 ### ROC Curve
 ![ROC Curve](images/roc_curve.png)
